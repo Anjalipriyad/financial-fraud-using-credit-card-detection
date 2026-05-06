@@ -6,8 +6,6 @@ This directory contains the React/Vite frontend for the GuardAI Fraud Detection 
 
 ![GuardAI Frontend Dashboard](./dashboard-preview.png)
 
-*(**Note**: Please save your screenshot as `dashboard-preview.png` in this frontend directory for the preview image to render!)*
-
 The dashboard is designed to give security teams and data scientists a real-time, comprehensive view of transaction traffic and the active machine learning model's performance.
 
 ### 🔬 Research & Machine Learning Context
@@ -52,3 +50,10 @@ Provides a live view of how the underlying ML algorithm is behaving:
 - **Build Tool**: Vite
 - **HTTP Client**: Axios (configured with a `/api` proxy to the FastAPI backend)
 - **Styling**: Pure CSS (`index.css`) utilizing CSS Grid and Flexbox.
+
+## Dataset & Models Setup
+Due to file size limits, the raw dataset and generated machine learning model `.pkl` files are not tracked in Git.
+
+1. Download the [Credit Card Fraud Dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) from Kaggle.
+2. Extract and place `creditcard.csv` inside the `data/` directory.
+3. Run `python fraud_detection.py` inside the `research/` directory to generate the `fraud_model.pkl` and `scaler.pkl` files needed by the backend.
